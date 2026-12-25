@@ -1,0 +1,10 @@
+class: Quotation
+table: quotation
+fields:
+  serviceRequestId: int
+  providerName: String
+  price: double
+  message: String
+  status: String
+  createdAt: DateTime
+  

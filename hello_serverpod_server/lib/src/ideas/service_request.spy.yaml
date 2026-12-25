@@ -1,0 +1,9 @@
+class: ServiceRequest
+table: service_request
+fields:
+  customerName: String
+  category: String
+  description: String
+  address: String
+  status: String
+  createdAt: DateTime

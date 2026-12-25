@@ -1,0 +1,26 @@
+emailIdp:
+  - startOtpLogin:
+  - verifyOtpLoginCode:
+  - finishOtpLogin:
+  - finishOtpRegistration:
+  - login:
+  - startRegistration:
+  - verifyRegistrationCode:
+  - finishRegistration:
+  - startPasswordReset:
+  - verifyPasswordResetCode:
+  - finishPasswordReset:
+  - hasAccount:
+idea:
+  - create:
+  - list:
+  - random:
+quotation:
+  - createQuotation:
+  - listQuotations:
+  - updateQuotationStatus:
+refreshJwtTokens:
+  - refreshAccessToken:
+serviceRequest:
+  - createRequest:
+  - listRequests:
