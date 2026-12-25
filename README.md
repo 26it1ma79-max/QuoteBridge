@@ -1,77 +1,87 @@
+# 🏠 QuoteBridge
 
+### A Local Home Services Marketplace
 
-## Prerequisites
+QuoteBridge is a Flutter-based application designed to connect customers with local home service providers through a simple and organized platform.
 
-- Git.
-- A Serverpod Cloud personal access token.
-- A globally unique Serverpod Cloud project name.
-- Billing configured on the Serverpod Cloud account when required for a Starter project.
+## 🎯 Problem Statement
 
-## macOS
+Finding reliable local service providers for everyday household needs can be difficult. Customers often struggle to find suitable professionals and communicate their service requirements.
 
-Run these commands in Terminal:
+QuoteBridge aims to simplify this process by providing a platform where customers can submit service requests and service providers can view available requests.
 
-```bash
-# Install Dart.
-brew tap dart-lang/dart
-brew trust dart-lang/dart
-brew install dart
+## ✨ Key Features
 
-# Install the Serverpod Cloud CLI.
-dart install serverpod_cloud_cli
-export PATH="$HOME/Library/Application Support/Dart/install/bin:$PATH"
+- Separate Customer and Service Provider interfaces.
+- Customer service request creation.
+- Multiple service categories:
+  - Electrician
+  - Plumber
+  - Carpenter
+  - Painter
+- Service request management through the backend.
+- Provider dashboard to view customer requests.
+- Cloud-deployed Serverpod backend.
 
-# Verify the tools.
-dart --version
-scloud --version
+## ⚙️ How It Works
 
-# Clone the repository.
-git clone https://github.com/CodArtist/ServerPod-Hackathon.git
-cd ServerPod-Hackathon/hello_serverpod_server
+1. Customers access the application.
+2. Customers select a service category.
+3. They provide their service requirements and address.
+4. The request is sent to the Serverpod backend.
+5. Service providers can view available requests through their dashboard.
 
-# Set your Cloud token and a globally unique project ID.
-export SERVERPOD_CLOUD_TOKEN='your-serverpod-token'
-PROJECT_NAME='your-unique-app-name'
+## 🛠️ Technology Stack
 
-# Create a database-enabled project and deploy the API and migrations.
-scloud --token "$SERVERPOD_CLOUD_TOKEN" --yes --non-interactive \
-  project create "$PROJECT_NAME" --enable-db
+| Technology | Purpose |
+|---|---|
+| Flutter | Frontend development |
+| Dart | Programming language |
+| Serverpod 4.2.0 | Backend framework |
+| PostgreSQL | Database |
+| Serverpod Cloud | Backend deployment |
 
-scloud --token "$SERVERPOD_CLOUD_TOKEN" --yes --non-interactive \
-  deploy "$PROJECT_NAME"
+## 🏗️ Project Structure
+
+```text
+ServerPod-Hackathon/
+│
+├── hello_serverpod_flutter/
+│   └── Flutter application
+│
+├── hello_serverpod_server/
+│   └── Serverpod backend
+│
+└── hello_serverpod_client/
+    └── Generated Serverpod client
 ```
 
-## Windows
+## 🔗 Backend Deployment
 
-Run these commands in PowerShell:
+**Serverpod API:**
 
-```powershell
-# Install Dart.
-winget install --id=Google.DartSDK -e
+https://quotebridge-manthan.api.serverpod.space
 
-# Close and reopen PowerShell, then install the Serverpod Cloud CLI.
-dart install serverpod_cloud_cli
-$env:Path += ";$env:LOCALAPPDATA\Dart\install\bin"
+Backend health-check endpoint:
 
-# Verify the tools.
-dart --version
-scloud --version
+https://quotebridge-manthan.api.serverpod.space/readyz
 
-# Clone the repository.
-git clone https://github.com/CodArtist/ServerPod-Hackathon.git
-cd ServerPod-Hackathon\hello_serverpod_server
+## 🚀 Future Improvements
 
-# Set your Cloud token and a globally unique project ID.
-$env:SERVERPOD_CLOUD_TOKEN = "your-serverpod-token"
-$projectName = "your-unique-app-name"
+- Complete authentication and user management.
+- Provider quotations and customer approval.
+- Booking confirmation.
+- Improved user experience.
+- Additional service categories.
 
-# Create a database-enabled project and deploy the API and migrations.
-scloud --token $env:SERVERPOD_CLOUD_TOKEN --yes --non-interactive `
-  project create $projectName --enable-db
+## 👨‍💻 Project Information
 
-scloud --token $env:SERVERPOD_CLOUD_TOKEN --yes --non-interactive `
-  deploy $projectName
-```
+**Project Name:** QuoteBridge
 
-If Serverpod Cloud says the project ID already exists, choose a different name, such as `your-unique-app-name-2`. Cloud applies the committed database migrations during deployment.
+**Hackathon:** Flutter Hackathon 2.0
 
+**Developer:** Manthan Kushwah
+
+---
+
+*QuoteBridge – Connecting Customers with Local Service Providers.*
