@@ -1,8 +1,4 @@
-# Steps to setup the code to start the hackathon
 
-Steps to setup the code to start the hackathon.
-
-This project deploys the Serverpod API and its PostgreSQL database to Serverpod Cloud. Flutter is not required for the deployment steps below.
 
 ## Prerequisites
 
@@ -78,3 +74,4 @@ scloud --token $env:SERVERPOD_CLOUD_TOKEN --yes --non-interactive `
 ```
 
 If Serverpod Cloud says the project ID already exists, choose a different name, such as `your-unique-app-name-2`. Cloud applies the committed database migrations during deployment.
+
